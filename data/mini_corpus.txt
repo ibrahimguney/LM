@@ -1,0 +1,7 @@
+Bugün hava çok güzel.
+Ali okula gitti.
+Ayşe kitabı okudu.
+Öğrenci sınavı geçti çünkü çok çalıştı.
+Türkiye'nin başkenti Ankara'dır.
+Büyük dil modelleri metni tokenlara ayırır.
+Tokenlar daha sonra sayısal kimliklere dönüştürülür.

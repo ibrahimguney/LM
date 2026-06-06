@@ -1,0 +1,150 @@
+
+--- Belge Parçaları / Chunks ---
+
+Chunk 1:
+# Büyük Dil Modelleri Ders Notu
+
+Chunk 2:
+Tokenization, metni modelin anlayabileceği küçük parçalara ayırma işlemidir. Bu parçalar kelime, ek, alt kelime veya noktalama işareti olabilir.
+
+Chunk 3:
+Embedding, tokenların sayısal vektörlerle temsil edilmesidir. Bu vektörler eğitim sırasında anlam ilişkilerini taşımayı öğrenir.
+
+Chunk 4:
+Positional encoding, tokenların cümledeki sırasını modele ekleyen yapıdır. Transformer modeli kelime sırasını doğal olarak bilmediği için pozisyon bilgisine ihtiyaç duyar.
+
+Chunk 5:
+Attention mekanizması, modelin bir tokenı işlerken diğer tokenlara ne kadar dikkat edeceğini hesaplar. Query, Key ve Value matrisleri attention hesaplamasının temelidir.
+
+Chunk 6:
+Multi-head attention, aynı cümleye birden fazla dikkat başlığıyla bakar. Böylece model özne, nesne, bağlam ve uzak ilişkiler gibi farklı bağlantıları yakalayabilir.
+
+Chunk 7:
+Transformer bloğu, multi-head attention, residual connection, layer normalization ve feed-forward network bileşenlerinden oluşur.
+
+Chunk 8:
+Softmax, modelin ürettiği logit skorlarını olasılıklara dönüştürür. Böylece model bir sonraki token için olasılık dağılımı üretir.
+
+Chunk 9:
+Cross-entropy loss, modelin gerçek tokena verdiği olasılığa göre hata hesaplar. Doğru tokena yüksek olasılık verilirse loss düşük olur.
+
+Chunk 10:
+Instruction tuning, modelin kullanıcı talimatlarına uygun cevap vermeyi öğrenmesidir. Özetleme, açıklama, listeleme ve test hazırlama gibi görevler bu kapsamdadır.
+
+Chunk 11:
+RAG, Retrieval-Augmented Generation anlamına gelir. Model cevabı üretmeden önce dış belgelerden ilgili parçaları getirir. Böylece cevap belgeye dayalı, güncel ve kaynaklı hale gelir.
+
+Chunk 12:
+RAG sisteminde belgeler önce küçük parçalara ayrılır. Bu parçalara chunk denir. Her chunk embedding veya benzer bir sayısal temsil ile saklanır.
+
+Chunk 13:
+Retriever, kullanıcının sorusuna en yakın belge parçalarını bulur. Daha sonra bu parçalar LLM'e bağlam olarak verilir.
+
+Chunk 14:
+RAG özellikle KİDR, YÖKAK kalite belgeleri, sürdürülebilirlik raporları, ders notları ve kurum içi dokümanlar için faydalıdır.
+
+======================================================================
+SORU: RAG nedir ve ne işe yarar?
+
+--- Retriever Sonuçları ---
+Chunk 14 | Benzerlik=0.198 | RAG özellikle KİDR, YÖKAK kalite belgeleri, sürdürülebilirlik raporları, ders no...
+Chunk  5 | Benzerlik=0.170 | Attention mekanizması, modelin bir tokenı işlerken diğer tokenlara ne kadar dikk...
+Chunk 11 | Benzerlik=0.160 | RAG, Retrieval-Augmented Generation anlamına gelir. Model cevabı üretmeden önce ...
+
+--- Mini RAG Cevabı ---
+Soruya en yakın belge parçalarına göre cevap:
+
+[Kaynak: Chunk 14 | Benzerlik: 0.198]
+RAG özellikle KİDR, YÖKAK kalite belgeleri, sürdürülebilirlik raporları, ders notları ve kurum içi dokümanlar için faydalıdır.
+
+[Kaynak: Chunk 5 | Benzerlik: 0.170]
+Attention mekanizması, modelin bir tokenı işlerken diğer tokenlara ne kadar dikkat edeceğini hesaplar. Query, Key ve Value matrisleri attention hesaplamasının temelidir.
+
+[Kaynak: Chunk 11 | Benzerlik: 0.160]
+RAG, Retrieval-Augmented Generation anlamına gelir. Model cevabı üretmeden önce dış belgelerden ilgili parçaları getirir. Böylece cevap belgeye dayalı, güncel ve kaynaklı hale gelir.
+
+Not: Bu mini örnek gerçek LLM kullanmaz. Gerçek RAG sisteminde bu kaynak parçaları bir LLM'e bağlam olarak verilir ve model bu parçalara dayanarak doğal dilde cevap üretir.
+
+======================================================================
+SORU: Attention mekanizması ne yapar?
+
+--- Retriever Sonuçları ---
+Chunk  5 | Benzerlik=0.417 | Attention mekanizması, modelin bir tokenı işlerken diğer tokenlara ne kadar dikk...
+Chunk  7 | Benzerlik=0.129 | Transformer bloğu, multi-head attention, residual connection, layer normalizatio...
+Chunk  6 | Benzerlik=0.107 | Multi-head attention, aynı cümleye birden fazla dikkat başlığıyla bakar. Böylece...
+
+--- Mini RAG Cevabı ---
+Soruya en yakın belge parçalarına göre cevap:
+
+[Kaynak: Chunk 5 | Benzerlik: 0.417]
+Attention mekanizması, modelin bir tokenı işlerken diğer tokenlara ne kadar dikkat edeceğini hesaplar. Query, Key ve Value matrisleri attention hesaplamasının temelidir.
+
+[Kaynak: Chunk 7 | Benzerlik: 0.129]
+Transformer bloğu, multi-head attention, residual connection, layer normalization ve feed-forward network bileşenlerinden oluşur.
+
+[Kaynak: Chunk 6 | Benzerlik: 0.107]
+Multi-head attention, aynı cümleye birden fazla dikkat başlığıyla bakar. Böylece model özne, nesne, bağlam ve uzak ilişkiler gibi farklı bağlantıları yakalayabilir.
+
+Not: Bu mini örnek gerçek LLM kullanmaz. Gerçek RAG sisteminde bu kaynak parçaları bir LLM'e bağlam olarak verilir ve model bu parçalara dayanarak doğal dilde cevap üretir.
+
+======================================================================
+SORU: Cross-entropy loss ne demektir?
+
+--- Retriever Sonuçları ---
+Chunk  9 | Benzerlik=0.373 | Cross-entropy loss, modelin gerçek tokena verdiği olasılığa göre hata hesaplar. ...
+Chunk  5 | Benzerlik=0.093 | Attention mekanizması, modelin bir tokenı işlerken diğer tokenlara ne kadar dikk...
+Chunk  1 | Benzerlik=0.000 | # Büyük Dil Modelleri Ders Notu...
+
+--- Mini RAG Cevabı ---
+Soruya en yakın belge parçalarına göre cevap:
+
+[Kaynak: Chunk 9 | Benzerlik: 0.373]
+Cross-entropy loss, modelin gerçek tokena verdiği olasılığa göre hata hesaplar. Doğru tokena yüksek olasılık verilirse loss düşük olur.
+
+[Kaynak: Chunk 5 | Benzerlik: 0.093]
+Attention mekanizması, modelin bir tokenı işlerken diğer tokenlara ne kadar dikkat edeceğini hesaplar. Query, Key ve Value matrisleri attention hesaplamasının temelidir.
+
+Not: Bu mini örnek gerçek LLM kullanmaz. Gerçek RAG sisteminde bu kaynak parçaları bir LLM'e bağlam olarak verilir ve model bu parçalara dayanarak doğal dilde cevap üretir.
+
+======================================================================
+SORU: KİDR belgeleri için hangi yöntem faydalıdır?
+
+--- Retriever Sonuçları ---
+Chunk 14 | Benzerlik=0.458 | RAG özellikle KİDR, YÖKAK kalite belgeleri, sürdürülebilirlik raporları, ders no...
+Chunk  8 | Benzerlik=0.094 | Softmax, modelin ürettiği logit skorlarını olasılıklara dönüştürür. Böylece mode...
+Chunk  4 | Benzerlik=0.081 | Positional encoding, tokenların cümledeki sırasını modele ekleyen yapıdır. Trans...
+
+--- Mini RAG Cevabı ---
+Soruya en yakın belge parçalarına göre cevap:
+
+[Kaynak: Chunk 14 | Benzerlik: 0.458]
+RAG özellikle KİDR, YÖKAK kalite belgeleri, sürdürülebilirlik raporları, ders notları ve kurum içi dokümanlar için faydalıdır.
+
+[Kaynak: Chunk 8 | Benzerlik: 0.094]
+Softmax, modelin ürettiği logit skorlarını olasılıklara dönüştürür. Böylece model bir sonraki token için olasılık dağılımı üretir.
+
+[Kaynak: Chunk 4 | Benzerlik: 0.081]
+Positional encoding, tokenların cümledeki sırasını modele ekleyen yapıdır. Transformer modeli kelime sırasını doğal olarak bilmediği için pozisyon bilgisine ihtiyaç duyar.
+
+Not: Bu mini örnek gerçek LLM kullanmaz. Gerçek RAG sisteminde bu kaynak parçaları bir LLM'e bağlam olarak verilir ve model bu parçalara dayanarak doğal dilde cevap üretir.
+
+======================================================================
+RAG Akışı Özeti:
+1. Belge oku
+2. Chunklara ayır
+3. Soru ve chunkları vektöre dönüştür
+4. Benzerlik hesapla
+5. En yakın chunkları getir
+6. Kaynaklı cevap üret
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/generated/interface/models.py", line 48821, in hydrate_crdt_from_proto
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/remote.py", line 747, in __call__
+  File "/tmp/tmp.9eeVjt35CN/artifact_tool_v2-2.7.5/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.

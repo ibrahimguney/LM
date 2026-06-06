@@ -1,0 +1,27 @@
+# Büyük Dil Modelleri Ders Notu
+
+Tokenization, metni modelin anlayabileceği küçük parçalara ayırma işlemidir. Bu parçalar kelime, ek, alt kelime veya noktalama işareti olabilir.
+
+Embedding, tokenların sayısal vektörlerle temsil edilmesidir. Bu vektörler eğitim sırasında anlam ilişkilerini taşımayı öğrenir.
+
+Positional encoding, tokenların cümledeki sırasını modele ekleyen yapıdır. Transformer modeli kelime sırasını doğal olarak bilmediği için pozisyon bilgisine ihtiyaç duyar.
+
+Attention mekanizması, modelin bir tokenı işlerken diğer tokenlara ne kadar dikkat edeceğini hesaplar. Query, Key ve Value matrisleri attention hesaplamasının temelidir.
+
+Multi-head attention, aynı cümleye birden fazla dikkat başlığıyla bakar. Böylece model özne, nesne, bağlam ve uzak ilişkiler gibi farklı bağlantıları yakalayabilir.
+
+Transformer bloğu, multi-head attention, residual connection, layer normalization ve feed-forward network bileşenlerinden oluşur.
+
+Softmax, modelin ürettiği logit skorlarını olasılıklara dönüştürür. Böylece model bir sonraki token için olasılık dağılımı üretir.
+
+Cross-entropy loss, modelin gerçek tokena verdiği olasılığa göre hata hesaplar. Doğru tokena yüksek olasılık verilirse loss düşük olur.
+
+Instruction tuning, modelin kullanıcı talimatlarına uygun cevap vermeyi öğrenmesidir. Özetleme, açıklama, listeleme ve test hazırlama gibi görevler bu kapsamdadır.
+
+RAG, Retrieval-Augmented Generation anlamına gelir. Model cevabı üretmeden önce dış belgelerden ilgili parçaları getirir. Böylece cevap belgeye dayalı, güncel ve kaynaklı hale gelir.
+
+RAG sisteminde belgeler önce küçük parçalara ayrılır. Bu parçalara chunk denir. Her chunk embedding veya benzer bir sayısal temsil ile saklanır.
+
+Retriever, kullanıcının sorusuna en yakın belge parçalarını bulur. Daha sonra bu parçalar LLM'e bağlam olarak verilir.
+
+RAG özellikle KİDR, YÖKAK kalite belgeleri, sürdürülebilirlik raporları, ders notları ve kurum içi dokümanlar için faydalıdır.

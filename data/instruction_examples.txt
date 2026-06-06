@@ -1,0 +1,3 @@
+Özetle: Büyük dil modelleri metni tokenlara ayırır, embedding vektörlerine dönüştürür ve Transformer bloklarıyla işler.
+Madde madde yaz: Tokenization, Embedding, Positional Encoding, Attention, Transformer, Softmax.
+Açıkla: RAG, büyük dil modelinin dış belgelerden bilgi getirerek cevap üretmesidir.
